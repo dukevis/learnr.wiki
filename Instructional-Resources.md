@@ -20,8 +20,13 @@ This repository will collect projects and resources for members of the Duke Univ
      This is a free course.  It can be started at any time, and you complete the exercises within the browser.  The error messages seem customized to offer hints, which seems like a nice feature.     
 
 - [swirl: Learn R, in R](http://swirlstats.com/)
+
+     Swirl is an R package that loads courses into RStudio.  Instructions show up inside the program, and you follow the instructions to proceed through the course.  All courses are free and self paced, available at any time.  There are several beginner-level courses, including "R Programming."
 - [Data Analysis and Visualization Using R](http://varianceexplained.org/RData/)
-- [**MANY R PROGRAMMING TUTORIALS**](http://www.listendata.com/p/r-programming-tutorials.html)
-- [**A Handbook of Statistical Analyses Using R**](https://cran.r-project.org/web/packages/HSAUR/vignettes/Ch_introduction_to_R.pdf), Find Other Chapters
-- [**Cookbook for R **](http://www.cookbook-r.com/)
-- [Learning R in 7 simple steps](http://www.datasciencecentral.com/profiles/blogs/learning-r-in-seven-simple-steps)
+
+     This course is free and self paced, available at any time.  There are lecture videos and quizzes (using Swirl, which means you take the quizzes right inside RStudio).  Lesson 1 focuses on basic R programming, Lesson 2 on visualization with ggplot2, Lesson 3 on statistical testing and prediction, and Lesson 4 on exploring data with data.table.
+- Additional options (from [DataScienceR](https://github.com/ujjwalkarn/DataScienceR/blob/master/README.md)):
+     - [**MANY R PROGRAMMING TUTORIALS**](http://www.listendata.com/p/r-programming-tutorials.html)
+     - [**A Handbook of Statistical Analyses Using R**](https://cran.r-project.org/web/packages/HSAUR/vignettes/Ch_introduction_to_R.pdf), Find Other Chapters
+     - [**Cookbook for R **](http://www.cookbook-r.com/)
+     - [Learning R in 7 simple steps](http://www.datasciencecentral.com/profiles/blogs/learning-r-in-seven-simple-steps)
