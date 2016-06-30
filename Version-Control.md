@@ -21,4 +21,4 @@ Keeping track of your R code will save a lot of headaches down the road.  Using 
 
 ## Bitbucket  
 
-[Bitbucket](https://bitbucket.org/) is similar to Github but offers unlimited free public and private repositories for up to 5 users per account.  If you sign up with your academic email address, your account should automatically be converted to an unlimited academic plan.  RStudio can send files to Bitbucket, just as it can to Github.
+[Bitbucket](https://bitbucket.org/) is similar to Github but offers unlimited free public and private repositories for up to 5 users per account.  If you sign up with your academic email address, your account should automatically be converted to an unlimited academic plan.  RStudio can send files to Bitbucket, just as it can to Github.  Bitbucket can also be used with the Desktop software [SourceTree](https://www.sourcetreeapp.com/). 
