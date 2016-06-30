@@ -14,4 +14,10 @@ Keeping track of your R code will save a lot of headaches down the road.  Using 
      * Github Desktop client
      The [Github Desktop client](https://desktop.github.com/) makes it easier to sync files on your computer with files on Github.  Just sign into your Github account, and the software will help you create or clone repositories that can then be synced to the Github server.  This is basically an alternative to using git from the command line.
      * Git and Github with RStudio
+     You could fill a library with all of the training videos, webguides, and books on github.... the following resources focus on using Rstudio/git/githib and do a great job.  One thing that is often implied (but is crucial to note) is that Rstudio's project management features play a large role in using git/github.  Even if you decide to never use git or github, I'd strongly recommend exploring the rstudio project features- they are very handy!!!
+          * [Garrett Grolemunds' Video Tutorial on git and gituhub (45 minutes or so)] (https://www.rstudio.com/resources/webinars/rstudio-essentials-webinar-series-managing-part-2/)  
+          * [Jenny Bryan's (most excellent) Happy git and github for the useR]
+(http://happygitwithr.com/)
+          * [Hadley Wickham's Step by Step](http://r-pkgs.had.co.nz/git.html)
 * Bitbucket
+     * [Bitbucket](https://bitbucket.org/) is similar to Github but offers unlimited free public and private repositories for up to 5 users per account.  If you sign up with your academic email address, your account should automatically be converted to an unlimited academic plan.
