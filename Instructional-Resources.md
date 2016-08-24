@@ -2,6 +2,9 @@
 
 This repository will collect projects and resources for members of the Duke University Libraries community who are learning R. Another, more detailed summary of R learning resources appears at [R bloggers](https://www.r-bloggers.com/how-to-learn-r-2/), including different "learning paths."
 
+## Web-based Tutorials
+- [An Introduction to R](https://cran.r-project.org/doc/manuals/R-intro.pdf)
+
 ## Introductory Courses
 - [Introduction to Probability and Data](https://www.coursera.org/learn/probability-intro) (Coursera)
 
@@ -30,3 +33,7 @@ This repository will collect projects and resources for members of the Duke Univ
      - [**A Handbook of Statistical Analyses Using R**](https://cran.r-project.org/web/packages/HSAUR/vignettes/Ch_introduction_to_R.pdf), Find Other Chapters
      - [**Cookbook for R **](http://www.cookbook-r.com/)
      - [Learning R in 7 simple steps](http://www.datasciencecentral.com/profiles/blogs/learning-r-in-seven-simple-steps)
+
+- [Data Carpentry R for data analysis for Ecology](http://www.datacarpentry.org/R-ecology-lesson/)
+
+     Data Carpentry teaches a course on R for Ecology projects, but the lessons start from scratch and should extend to a variety of different types of data projects.  The instructors' materials have been made openly available, which makes this work fairly well as a self-paced, online course.
