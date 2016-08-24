@@ -2,7 +2,7 @@
 
 This repository will collect projects and resources for members of the Duke University Libraries community who are learning R. Another, more detailed summary of R learning resources appears at [R bloggers](https://www.r-bloggers.com/how-to-learn-r-2/), including different "learning paths."
 
-## Web-based Tutorials
+## Documentation
 - [An Introduction to R](https://cran.r-project.org/doc/manuals/R-intro.pdf)
 
 ## Introductory Courses
